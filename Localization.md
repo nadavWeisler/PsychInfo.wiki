@@ -1,5 +1,3 @@
-# Localiztion
-
 Created for orgenize localization files.
 
 Our localization system is based on i18n lib, which takes json files of each language and fit the right tranlation by the selected language.
